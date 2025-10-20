@@ -1,0 +1,35 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.flyers-title {
+  font-family: "Bebas Neue", sans-serif;
+  color: #f47a2a;
+  text-shadow: 3px 2px 4px #000;
+  letter-spacing: 2px;
+  text-align: center;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  font-size: clamp(3rem, 5vw, 8rem);
+}
+
+.card {
+  padding: 2em;
+}
+
+.flyers-btn {
+  background-color: #f87016 !important;
+  border-color: #f87016 !important;
+  color: white !important;
+}
+
+.flyers-btn:hover,
+.flyers-btn:focus,
+.flyers-btn:active {
+  background-color: #f26006 !important;
+  border-color: #ff8c42 !important;
+  color: white !important;
+}
